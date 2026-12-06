@@ -103,7 +103,7 @@ Test errors of the random forest over 100 random seeds:
 
 ## Files Structure
 
-- **`rainfall_classification.Rmd`**: Implementation, evaluation and analysis.
+- **`rainfall_classification.R`**: Implementation, evaluation and analysis, with the task structure kept as comments.
 - **`data/`**
   - **`rainfall_train.csv`**: The training data.
   - **`rainfall_test.csv`**: The test data.
@@ -122,11 +122,11 @@ cd Unimelb_MAST90138_Rainfall_Classification
 2. Install the required R packages.
 
 ```bash
-Rscript -e 'install.packages(c("MASS", "pls", "randomForest", "rmarkdown"), repos = "https://cloud.r-project.org")'
+Rscript -e 'install.packages(c("MASS", "pls", "randomForest"), repos = "https://cloud.r-project.org")'
 ```
 
-3. Knit the R Markdown file in RStudio or using the command line.
+3. Run the R script in RStudio or using the command line.
 
 ```bash
-Rscript -e 'rmarkdown::render("rainfall_classification.Rmd")'
+Rscript rainfall_classification.R
 ```
